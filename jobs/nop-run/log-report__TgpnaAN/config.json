@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "log-report__TgpnaAN",
+    "trials_dir": "jobs\\nop-run",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "2bc24c15-76c9-491b-85da-d136b63312cc"
+}

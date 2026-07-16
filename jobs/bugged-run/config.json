@@ -1,0 +1,8 @@
+{
+    "job_name": "bugged-run",
+    "tasks": [
+        {
+            "path": "."
+        }
+    ]
+}

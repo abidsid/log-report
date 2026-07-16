@@ -1,0 +1,13 @@
+{
+    "job_name": "nop-run",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "."
+        }
+    ]
+}

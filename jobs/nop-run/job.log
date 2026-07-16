@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__34af7b172619868488a947d5586a8358: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "C:\Users\Administrator\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "C:\Users\Administrator\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\Administrator\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "C:\Users\Administrator\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__tgpnaan__env --project-directory D:\Workspace\AI_training\fix-task-broken\log-report\environment -f C:\Users\Administrator\AppData\Local\Temp\tmp1a1uf4x7\log-report__TgpnaAN__env-docker-compose-resources.json -f C:\Users\Administrator\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\Administrator\AppData\Local\Temp\tmp4jvtb3n_\docker-compose-mounts.json cp main:/app/report.json jobs\nop-run\log-report__TgpnaAN\artifacts\app\report.json. Return code: 1. Stdout:  log-report__tgpnaan__env-main-1 copy log-report__tgpnaan__env-main-1:/app/report.json to jobs\nop-run\log-report__TgpnaAN\artifacts\app\report.json Copying
+Error response from daemon: Could not find the file /app/report.json in container a90360e4db465052f1a804e5476a3d6ffd814e67d4c7c93e971e8b867290caf1
+. Stderr: None. 

@@ -1,0 +1,8 @@
+{
+    "job_name": "verify-fix",
+    "tasks": [
+        {
+            "path": "."
+        }
+    ]
+}
